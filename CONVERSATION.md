@@ -2,7 +2,8 @@
 
 **Project:** Raspberry Pi 4B VPN Gateway (OpenVPN & VLESS)  
 **Created:** February 13, 2026  
-**Last Updated:** February 14, 2026 (Added file upload feature for .ovpn files)
+**Last Updated:** February 14, 2026 (Added file upload feature for .ovpn files)  
+**Git Repository:** Initialized with complete version history (v1.0 - v1.6)
 
 ---
 
