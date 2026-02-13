@@ -1,0 +1,39 @@
+# VPN Gateway - Git Ignore File
+
+# VPN Configuration Files (may contain credentials)
+*.ovpn
+*.conf
+config.json
+credentials.txt
+
+# SSH Keys
+*.key
+*.pem
+id_rsa*
+*.pub
+
+# Backup Files
+*.backup
+*.bak
+*.tar.gz
+
+# Temporary Files
+*.tmp
+*.log
+*.swp
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-*
+
+# Private/Local Development
+private/
+local/
+test-configs/
