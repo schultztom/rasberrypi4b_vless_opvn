@@ -1,5 +1,10 @@
 # Raspberry Pi 4B - VPN Gateway (OpenVPN & VLESS)
 
+> **⚠️ DEVELOPMENT STATUS**  
+> This project is currently under active development and has not been tested in real-world production environments. While the core functionality has been implemented and documented, it should be considered **experimental software**. Use at your own risk and thoroughly test in a controlled environment before deploying for critical applications. Contributions, testing feedback, and issue reports are welcome!
+
+---
+
 Transform your Raspberry Pi 4B into a secure VPN gateway with an easy-to-use web interface. Supports both OpenVPN and VLESS (Xray) protocols with automatic kill switch protection.
 
 ## 🔐 Key Features
